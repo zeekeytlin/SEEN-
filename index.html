@@ -1,0 +1,595 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SEEN. An interactive multimedia experience exploring gender, colorism, beauty standards, and women's visibility on social media.">
+    <title>SEEN. — Who Gets to Be Seen?</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="site-header">
+    <a href="#" class="logo">SEEN.</a>
+    <p>GENDER. MEDIA. VISIBILITY.</p>
+</header>
+
+<main class="experience">
+
+    <div class="intro">
+        <span class="eyebrow">AN INTERACTIVE MULTIMEDIA EXPERIENCE</span>
+        <h1>Who gets to<br>be <span>seen?</span></h1>
+        <p>
+            Two best friends. One shared dream.
+            And a digital world that doesn't always see women equally.
+        </p>
+        <p class="intro-note">
+            Explore their story and look beyond the numbers.
+        </p>
+    </div>
+
+    <!-- PHONE INTERFACE -->
+    <section class="phone-shell">
+
+        <div class="phone-top">
+            <span id="clock">9:41</span>
+            <div class="phone-indicators">
+                <span>●</span>
+                <span>◖</span>
+                <span>▰</span>
+            </div>
+        </div>
+
+        <div class="phone-content">
+
+            <!-- LOCK SCREEN -->
+            <section class="screen active" id="lock-screen">
+
+                <div class="lock-background">
+                    <img src="images/scene-friends.jpg" alt="Aimee and AJ together">
+                </div>
+
+                <div class="lock-overlay"></div>
+
+                <div class="lock-content">
+                    <p class="lock-date">A STORY ABOUT GENDER AND VISIBILITY</p>
+                    <h1 class="lock-time" id="lock-time">9:41</h1>
+
+                    <p class="lock-message">
+                        Not everyone is seen<br>
+                        in the same way.
+                    </p>
+
+                    <button class="primary-button" onclick="openScreen('home-screen')">
+                        Unlock experience →
+                    </button>
+                </div>
+
+            </section>
+
+            <!-- HOME SCREEN -->
+            <section class="screen" id="home-screen">
+
+                <div class="screen-heading">
+                    <p class="small-label">YOUR PHONE</p>
+                    <h2>Good afternoon.</h2>
+                    <p class="muted">A story about two friends is waiting for you.</p>
+                </div>
+
+                <div class="home-wallpaper">
+                    <img src="images/scene-friends.jpg" alt="Aimee and AJ spending time together">
+                    <div class="wallpaper-caption">
+                        <span>THE BEGINNING</span>
+                        <h3>It started with a dream they shared.</h3>
+                    </div>
+                </div>
+
+                <div class="app-grid">
+
+                    <button class="app" onclick="openScreen('social-screen')">
+                        <span class="app-icon pink-icon">♡</span>
+                        <span>Social</span>
+                    </button>
+
+                    <button class="app" onclick="openScreen('comparison-screen')">
+                        <span class="app-icon purple-icon">▥</span>
+                        <span>Insights</span>
+                    </button>
+
+                    <button class="app" onclick="openScreen('notifications-screen')">
+                        <span class="app-icon red-icon">♡</span>
+                        <span>Comments</span>
+                    </button>
+
+                    <button class="app" onclick="openScreen('impact-screen')">
+                        <span class="app-icon blue-icon">✉</span>
+                        <span>Messages</span>
+                    </button>
+
+                </div>
+
+                <div class="home-bottom">
+                    <p>Two women. Different experiences of online visibility.</p>
+                </div>
+
+            </section>
+
+            <!-- SOCIAL MEDIA / CHARACTERS -->
+            <section class="screen" id="social-screen">
+
+                <div class="app-header">
+                    <button class="back-button" onclick="openScreen('home-screen')">←</button>
+                    <h2>socials</h2>
+                    <span>•••</span>
+                </div>
+
+                <p class="small-label">MEET THE CREATORS</p>
+
+                <div class="profile-card">
+                    <img src="images/aimee.jpg" alt="Portrait of Aimee Hermosa">
+                    <div class="profile-info">
+                        <h3>Aimee Hermosa</h3>
+                        <p>@heraims</p>
+                        <span class="profile-tag">LIFESTYLE · BEAUTY</span>
+                    </div>
+                </div>
+
+                <p class="profile-description">
+                    Aimee loves fashion, beauty, and documenting little moments.
+                    She dreams of building a community through her content.
+                </p>
+
+                <div class="profile-card">
+                    <img src="images/aj.jpg" alt="Portrait of AJ Vergara">
+                    <div class="profile-info">
+                        <h3>AJ Vergara</h3>
+                        <p>@itsaj</p>
+                        <span class="profile-tag">CREATIVE · LIFESTYLE</span>
+                    </div>
+                </div>
+
+                <p class="profile-description">
+                    AJ is creative, expressive, and always coming up with new ideas.
+                    She wants to share her perspective with the world.
+                </p>
+
+                <div class="story-image">
+                    <img src="images/scene-friends.jpg" alt="Aimee and AJ creating content together">
+                </div>
+
+                <p class="story-caption">
+                    They started creating content together. At first,
+                    everything felt exciting. They were simply two friends
+                    trying to make their dreams happen.
+                </p>
+
+                <button class="next-button" onclick="openScreen('comparison-screen')">
+                    See what happened next →
+                </button>
+
+            </section>
+
+            <!-- COMPARISON / VISIBILITY -->
+            <section class="screen" id="comparison-screen">
+
+                <div class="app-header">
+                    <button class="back-button" onclick="openScreen('social-screen')">←</button>
+                    <h2>insights</h2>
+                    <span>•••</span>
+                </div>
+
+                <p class="small-label">A FEW WEEKS LATER</p>
+                <h2 class="section-title">Same effort.<br>Different attention.</h2>
+
+                <div class="post-card">
+                    <div class="post-user">
+                        <img src="images/aimee.jpg" alt="Aimee's profile">
+                        <div>
+                            <strong>Aimee Hermosa</strong>
+                            <p>@heraims</p>
+                        </div>
+                    </div>
+
+                    <img class="post-image" src="images/post-aimee.jpg" alt="Aimee's social media post">
+
+                    <div class="post-stats">
+                        <span>♡ 24.8K</span>
+                        <span>◯ 1.2K comments</span>
+                    </div>
+
+                    <p class="post-caption">
+                        <strong>@heraims</strong> little moments lately ♡
+                    </p>
+                </div>
+
+                <div class="post-card">
+                    <div class="post-user">
+                        <img src="images/aj.jpg" alt="AJ's profile">
+                        <div>
+                            <strong>AJ Vergara</strong>
+                            <p>@itsaj</p>
+                        </div>
+                    </div>
+
+                    <img class="post-image" src="images/post-aj.jpg" alt="AJ's social media post">
+
+                    <div class="post-stats">
+                        <span>♡ 436</span>
+                        <span>◯ 28 comments</span>
+                    </div>
+
+                    <p class="post-caption">
+                        <strong>@itsaj</strong> finally sharing something I've been working on.
+                    </p>
+                </div>
+
+                <p class="fiction-note">
+                    *Profiles, posts, comments, and engagement figures are fictional
+                    examples created for this experience.
+                </p>
+
+                <div class="reflection">
+                    <span>THINK ABOUT IT</span>
+                    <p>
+                        Both girls put time, effort, and creativity into their content.
+                        Why, then, was one receiving significantly more attention?
+                        How might gendered beauty expectations influence who is seen
+                        as attractive or marketable?
+                    </p>
+                </div>
+
+                <button class="next-button" onclick="openScreen('notifications-screen')">
+                    Read the comments →
+                </button>
+
+            </section>
+
+            <!-- COMMENTS / COLORISM -->
+            <section class="screen" id="notifications-screen">
+
+                <div class="app-header">
+                    <button class="back-button" onclick="openScreen('comparison-screen')">←</button>
+                    <h2>notifications</h2>
+                    <span>♡</span>
+                </div>
+
+                <p class="small-label">THE COMMENTS SECTION</p>
+                <h2 class="section-title">Not all attention<br>feels good.</h2>
+
+                <div class="comment-post">
+                    <img src="images/scene-comparison.jpg" alt="A scene showing the contrast between Aimee and AJ">
+                </div>
+
+                <div class="comment">
+                    <div class="comment-avatar">A</div>
+                    <div>
+                        <strong>@randomuser01</strong>
+                        <p>You two are so pretty, but she definitely has the influencer look.</p>
+                        <span>2h · Reply · ♡ 124</span>
+                    </div>
+                </div>
+
+                <div class="comment">
+                    <div class="comment-avatar">♡</div>
+                    <div>
+                        <strong>@user234</strong>
+                        <p>Why is she even trying? Her friend is obviously more marketable.</p>
+                        <span>3h · Reply · ♡ 89</span>
+                    </div>
+                </div>
+
+                <div class="comment">
+                    <div class="comment-avatar">M</div>
+                    <div>
+                        <strong>@mariaaa</strong>
+                        <p>The lighter one is prettier. That's just the truth.</p>
+                        <span>4h · Reply · ♡ 56</span>
+                    </div>
+                </div>
+
+                <p class="fiction-note">
+                    *These fictional comments illustrate colorist attitudes and
+                    appearance-based judgment. They are not actual user comments.
+                </p>
+
+                <div class="reflection">
+                    <span>LOOK CLOSER</span>
+                    <p>
+                        These comments reflect how colorism and colonial beauty
+                        standards can shape how women are judged. Lighter skin
+                        and Eurocentric features are often treated as more desirable,
+                        reinforcing narrow ideas of beauty and femininity.
+                    </p>
+                </div>
+
+                <button class="next-button" onclick="openScreen('impact-screen')">
+                    See how it affected them →
+                </button>
+
+            </section>
+
+            <!-- IMPACT / MESSAGES -->
+            <section class="screen" id="impact-screen">
+
+                <div class="app-header">
+                    <button class="back-button" onclick="openScreen('notifications-screen')">←</button>
+                    <h2>messages</h2>
+                    <span>•••</span>
+                </div>
+
+                <p class="small-label">BEHIND THE SCREEN</p>
+                <h2 class="section-title">Some things<br>stay with you.</h2>
+
+                <div class="impact-image">
+                    <img src="images/scene-alone.jpg" alt="AJ alone after experiencing hurtful comments">
+                </div>
+
+                <p class="story-caption">
+                    At first, AJ tried to ignore the comments. Eventually,
+                    the comparisons started affecting how she saw herself.
+                    Even creating content began to feel different.
+                </p>
+
+                <div class="chat-box">
+
+                    <div class="chat-message friend">
+                        <span>AJ</span>
+                        I think I'll stop posting for a while.
+                    </div>
+
+                    <div class="chat-message aimee-message">
+                        <span>Aimee</span>
+                        Wait, why? Is everything okay?
+                    </div>
+
+                    <div class="chat-message friend">
+                        <span>AJ</span>
+                        I don't know. It feels like no matter what I do,
+                        people only see how I look.
+                    </div>
+
+                    <div class="chat-message friend">
+                        <span>AJ</span>
+                        And lately, I feel like I'm just being compared to you.
+                    </div>
+
+                    <div class="chat-message aimee-message">
+                        <span>Aimee</span>
+                        AJ, I never wanted you to feel that way.
+                    </div>
+
+                </div>
+
+                <div class="reflection">
+                    <span>BEYOND THE NUMBERS</span>
+                    <p>
+                        Online visibility is not just about likes and followers.
+                        Gendered expectations and appearance-based judgment can
+                        affect confidence, identity, relationships, and self-worth.
+                    </p>
+                </div>
+
+                <button class="next-button" onclick="openScreen('response-screen')">
+                    What would you do? →
+                </button>
+
+            </section>
+
+            <!-- DIGITAL RESISTANCE -->
+            <section class="screen" id="response-screen">
+
+                <div class="app-header">
+                    <button class="back-button" onclick="openScreen('impact-screen')">←</button>
+                    <h2>your response</h2>
+                    <span>♡</span>
+                </div>
+
+                <p class="small-label">A MOMENT TO RESPOND</p>
+                <h2 class="section-title">What would you do?</h2>
+
+                <p class="story-caption">
+                    Imagine seeing these comments on your best friend's post.
+                    How would you respond to online discrimination?
+                </p>
+
+                <div class="response-options">
+
+                    <button class="response-choice" onclick="chooseResponse('support')">
+                        <span>♡</span>
+                        <div>
+                            <strong>Support your friend</strong>
+                            <p>Remind her that her worth isn't defined by likes or appearance.</p>
+                        </div>
+                        <span>→</span>
+                    </button>
+
+                    <button class="response-choice" onclick="chooseResponse('speak')">
+                        <span>✎</span>
+                        <div>
+                            <strong>Speak up</strong>
+                            <p>Challenge the harmful beauty standards behind the comments.</p>
+                        </div>
+                        <span>→</span>
+                    </button>
+
+                    <button class="response-choice" onclick="chooseResponse('report')">
+                        <span>⚑</span>
+                        <div>
+                            <strong>Report the comments</strong>
+                            <p>Use platform tools to flag harmful or discriminatory content.</p>
+                        </div>
+                        <span>→</span>
+                    </button>
+
+                </div>
+
+                <div class="response-outcome" id="response-outcome" hidden>
+                    <span class="small-label">YOUR RESPONSE</span>
+                    <h3 id="outcome-title"></h3>
+                    <p id="outcome-text"></p>
+                    <p class="outcome-reflection" id="outcome-reflection"></p>
+                </div>
+
+                <button class="next-button" onclick="openScreen('ending-screen')">
+                    Continue to the ending →
+                </button>
+
+            </section>
+
+            <!-- ENDING -->
+            <section class="screen" id="ending-screen">
+
+                <div class="ending-image">
+                    <img src="images/scene-ending.jpg" alt="Aimee and AJ reconnecting">
+                </div>
+
+                <div class="ending-content">
+
+                    <p class="small-label">A DIFFERENT KIND OF VISIBILITY</p>
+
+                    <h2>They were never<br>each other's <span>competition.</span></h2>
+
+                    <p>
+                        Aimee eventually realizes that staying silent only allows
+                        the comparisons to continue. She speaks up, not to defend
+                        her popularity, but to challenge the standards that hurt
+                        her friend.
+                    </p>
+
+                    <p>
+                        The two begin creating together again, choosing to celebrate
+                        their differences instead of letting the internet turn them
+                        against each other.
+                    </p>
+
+                    <div class="ending-quote">
+                        "Being different was never the problem.
+                        The problem was believing that only one kind
+                        of beauty deserved to be seen."
+                    </div>
+
+                    <div class="reflection">
+                        <span>ONE LAST THOUGHT</span>
+                        <p>
+                            Who gets seen online is influenced by more than
+                            individual talent. Gender, representation, beauty
+                            standards, and platform systems all shape whose
+                            voices receive attention.
+                        </p>
+                    </div>
+
+                    <button class="next-button" onclick="openScreen('film-screen')">
+                        Explore the film →
+                    </button>
+
+                </div>
+
+            </section>
+
+            <!-- FILM ARCHIVE -->
+            <section class="screen" id="film-screen">
+
+                <div class="app-header">
+                    <button class="back-button" onclick="openScreen('ending-screen')">←</button>
+                    <h2>film archive</h2>
+                    <span>✦</span>
+                </div>
+
+                <p class="small-label">THE STORY BEHIND SEEN.</p>
+                <h2 class="section-title">More than what<br>we see.</h2>
+
+                <p class="story-caption">
+                    The interactive experience ends here, but Aimee and AJ's
+                    story continues in the original short film.
+                </p>
+
+                <div class="film-still">
+                    <img src="images/scene-friends-talk.jpg" alt="Aimee and AJ talking in a scene from the short film">
+                    <span>SELECTED SCENE 01</span>
+                </div>
+
+                <div class="film-still">
+                    <img src="images/scene-statement.jpg" alt="Aimee speaking up in a scene from the short film">
+                    <span>SELECTED SCENE 02</span>
+                </div>
+
+                <div class="film-still">
+                    <img src="images/scene-ending.jpg" alt="Aimee and AJ in the ending scene">
+                    <span>SELECTED SCENE 03</span>
+                </div>
+
+                <div class="film-message">
+                    <h3>Watch the full story.</h3>
+                    <p>
+                        See how their friendship changes as they navigate social media,
+                        beauty standards, and the pressure to be seen.
+                    </p>
+
+                 
+                    <a href="https://youtu.be/WD05LtJucFk?si=k_--k4bWBJNnET7Z"class="film-button">
+                        Watch the short film ↗
+                    </a>
+                </div>
+
+                <!-- ACKNOWLEDGEMENTS -->
+                <div class="acknowledgements">
+                    <span class="small-label">CREDITS & ACKNOWLEDGEMENTS</span>
+
+                    <h3>Behind this experience</h3>
+
+                    <p>
+                        The images featured in this interactive experience are
+                        selected stills from my previously created short film.
+                        Permission to use the images and portrayals was obtained
+                        from the actors involved.
+                    </p>
+
+                    <p>
+                        AI assistance was used to help polish and refine portions
+                        of the website's HTML, CSS, and JavaScript code. The
+                        concept, creative direction, story, and final content
+                        decisions remain my own.
+                    </p>
+                </div>
+
+                <div class="final-note">
+                    <h2>SEEN.</h2>
+                    <p>Who gets to be seen, and who gets left behind?</p>
+                    <span>
+                        A MULTIMEDIA EXPERIENCE ABOUT GENDER,
+                        COLORISM, AND DIGITAL VISIBILITY.
+                    </span>
+                </div>
+
+                <button class="restart-button" onclick="restartExperience()">
+                    ↺ Experience again
+                </button>
+
+            </section>
+
+        </div>
+
+        <div class="phone-bottom">
+            <div class="home-indicator"></div>
+        </div>
+
+    </section>
+
+    <footer class="site-footer">
+        <p>SEEN. — Who Gets to Be Seen?</p>
+        <p>A multimedia exploration of gender, colorism, representation, and digital visibility.</p>
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
